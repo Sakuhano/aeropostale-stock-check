@@ -1,0 +1,7 @@
+name: test-ntfy
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -d "GitHub test works" ntfy.sh/${{ secrets.NTFY_TOPIC }}

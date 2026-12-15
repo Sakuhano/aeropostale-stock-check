@@ -1,6 +1,6 @@
 import os, sys, requests
 
-PID, SIZE, COLOR = "60177147", "9600", "47"  # 9600 = XL
+PID, SIZE, COLOR = "60177147", "9600", "47"
 PAGE = "https://www.aeropostale.com/chicago-bears-tattoo-mesh-top/60177147.html"
 URL = ("https://www.aeropostale.com/on/demandware.store/Sites-aeropostale-Site/"
        f"default/Product-Variation?pid={PID}&dwvar_{PID}_size={SIZE}"

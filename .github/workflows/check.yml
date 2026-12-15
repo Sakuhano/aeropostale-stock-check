@@ -4,8 +4,8 @@ on:
     - cron: "*/15 * * * *"
   workflow_dispatch:
 permissions:
-contents: read
-actions: write
+  contents: read
+  actions: write
 jobs:
   check:
     runs-on: ubuntu-latest

@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
+    inputs:
+      test:
+        type: boolean
+        default: false
 permissions:
   contents: read
   actions: write
@@ -21,6 +25,7 @@ jobs:
         run: python check.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TEST_RUN: ${{ inputs.test }}
       - if: steps.check.outputs.found == 'true'
         run: gh workflow disable stock.yml
         env:

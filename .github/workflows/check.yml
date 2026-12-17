@@ -1,7 +1,7 @@
 name: stock-check
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7,25,37,52 * * * *"
   workflow_dispatch:
 permissions:
   contents: read

@@ -22,6 +22,6 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - if: steps.check.outputs.found == 'true'
-        run: gh workflow disable check.yml
+        run: gh workflow disable stock.yml
         env:
           GH_TOKEN: ${{ github.token }}

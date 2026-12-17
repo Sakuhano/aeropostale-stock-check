@@ -18,7 +18,7 @@ PAGE = (
 HEARTBEAT_HOUR_UTC = 15
 
 topic = os.environ["NTFY_TOPIC"]
-manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+manual = os.environ.get("TEST_RUN") == "true"
 
 now = datetime.datetime.utcnow()
 heartbeat = (now.hour == HEARTBEAT_HOUR_UTC and now.minute < 15) and not manual
